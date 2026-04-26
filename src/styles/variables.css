@@ -1,0 +1,35 @@
+:root {
+  /* Colors - Premium Obsidian Palette */
+  --bg-primary: #050505;
+  --bg-secondary: #0a0a0a;
+  --surface: #0f0f0f;
+  --surface-accent: #161616;
+  
+  --accent-primary: #00ff88;
+  --accent-primary-rgb: 0, 255, 136;
+  --accent-secondary: #00d4ff;
+  --accent-secondary-rgb: 0, 212, 255;
+  
+  --text-main: #ffffff;
+  --text-dim: #a1a1a1;
+  --text-muted: #666666;
+
+  /* Typography */
+  --font-main: 'Outfit', sans-serif;
+  --leading-tight: 1.1;
+  --leading-normal: 1.6;
+
+  /* Transitions */
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-speed: 0.4s;
+
+  /* Spacing */
+  --container-max: 1400px;
+  --section-padding: 160px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 80px;
+  }
+}

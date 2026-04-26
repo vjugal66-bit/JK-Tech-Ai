@@ -1,0 +1,162 @@
+.section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.trustBar {
+  padding: 40px 0;
+  background-color: var(--surface);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee {
+  display: inline-flex;
+  gap: 100px;
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.industryItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+.industryItem:hover {
+  opacity: 1;
+  color: var(--accent-primary);
+}
+
+.metricGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-top: 60px;
+}
+
+.metricCard {
+  background-color: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 32px;
+  padding: 60px 40px;
+  text-align: center;
+  transition: all 0.5s var(--ease-premium);
+}
+
+.metricCard:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-primary);
+  background-color: var(--surface-accent);
+}
+
+.metricValue {
+  display: block;
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 16px;
+  background: linear-gradient(to bottom, #fff, var(--text-dim));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.metricLabel {
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--accent-secondary);
+}
+
+.ctaSection {
+  background: linear-gradient(to right, var(--bg-secondary), var(--bg-primary));
+  border-radius: 60px;
+  padding: 100px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin: 60px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaTitle {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  margin-bottom: 40px;
+}
+
+.ctaActions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.whatsAppBtn {
+  background-color: #25D366;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.4s var(--ease-premium);
+}
+
+.whatsAppBtn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(37, 211, 102, 0.3);
+}
+
+.callBtn {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 20px 40px;
+  border-radius: 16px;
+  color: white;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.4s var(--ease-premium);
+}
+
+.callBtn:hover {
+  background-color: white;
+  color: black;
+  transform: translateY(-5px);
+}
+
+@media (max-width: 1024px) {
+  .metricGrid {
+    grid-template-columns: 1fr;
+  }
+  .ctaSection {
+    padding: 60px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ctaActions {
+    flex-direction: column;
+  }
+}

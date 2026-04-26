@@ -1,0 +1,250 @@
+.page {
+  padding-top: 150px;
+  padding-bottom: 150px;
+  background-color: var(--bg-primary);
+  min-height: 100vh;
+}
+
+.backLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--text-dim);
+  margin-bottom: 60px;
+  width: fit-content;
+  transition: color 0.3s ease;
+}
+
+.backLink:hover {
+  color: var(--accent-primary);
+}
+
+.header {
+  margin-bottom: 80px;
+}
+
+.category {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--accent-primary);
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: clamp(3rem, 10vw, 8rem);
+  font-weight: 900;
+  line-height: 0.85;
+  letter-spacing: -0.06em;
+}
+
+.heroImage {
+  width: 100%;
+  aspect-ratio: 21 / 9;
+  border-radius: 40px;
+  overflow: hidden;
+  margin-bottom: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.heroImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 120px;
+}
+
+.stat {
+  padding: 40px;
+  background-color: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 32px;
+  text-align: center;
+}
+
+.statLabel {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--text-main);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 100px;
+}
+
+.section {
+  margin-bottom: 80px;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  margin-bottom: 32px;
+}
+
+.sectionText {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+  font-weight: 500;
+}
+
+.problemSolution {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.box {
+  background-color: var(--surface-accent);
+  padding: 40px;
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.boxTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.2rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.boxText {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+}
+
+.sidebarSection {
+  margin-bottom: 60px;
+}
+
+.sidebarTitle {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 16px;
+}
+
+.featureList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.featureList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  font-weight: 500;
+  color: var(--text-dim);
+}
+
+.techStack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.techBadge {
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.footer {
+  margin-top: 150px;
+}
+
+.ctaBox {
+  padding: 100px;
+  background: linear-gradient(to right, var(--bg-secondary), var(--bg-primary));
+  border-radius: 60px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.ctaTitle {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+
+.ctaBtn {
+  background-color: var(--accent-primary);
+  color: var(--bg-primary);
+  padding: 24px 48px;
+  border-radius: 20px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.4s var(--ease-premium);
+}
+
+.ctaBtn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 255, 136, 0.3);
+}
+
+@media (max-width: 1024px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  .heroImage {
+    aspect-ratio: 16 / 9;
+  }
+  .problemSolution {
+    grid-template-columns: 1fr;
+  }
+  .statsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding-top: 100px;
+  }
+  .ctaBox {
+    padding: 60px 30px;
+  }
+}

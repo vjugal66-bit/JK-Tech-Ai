@@ -1,0 +1,36 @@
+.page {
+  padding-top: 150px;
+  padding-bottom: 100px;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+}
+
+.header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--accent-secondary);
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  margin-bottom: 32px;
+}
+
+.desc {
+  font-size: 1.1rem;
+  color: var(--text-dim);
+  font-weight: 500;
+}

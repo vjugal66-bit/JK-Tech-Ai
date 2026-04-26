@@ -1,0 +1,145 @@
+.page {
+  padding-top: 150px;
+  padding-bottom: 100px;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 160px;
+}
+
+.imageContainer {
+  position: relative;
+  border-radius: 40px;
+  overflow: hidden;
+  aspect-ratio: 1 / 1.2;
+  background-color: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 1s var(--ease-premium);
+}
+
+.imageContainer:hover .image {
+  transform: scale(1.05);
+}
+
+.label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--accent-primary);
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  margin-bottom: 32px;
+}
+
+.bio {
+  font-size: 1.2rem;
+  color: var(--text-dim);
+  line-height: 1.6;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 160px;
+}
+
+.card {
+  padding: 50px;
+  background-color: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 40px;
+  transition: all 0.5s var(--ease-premium);
+}
+
+.card:hover {
+  border-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-10px);
+}
+
+.cardIcon {
+  width: 56px;
+  height: 56px;
+  background: var(--surface-accent);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-primary);
+  margin-bottom: 32px;
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.cardDesc {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.quoteSection {
+  text-align: center;
+  padding: 120px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.quote {
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1.2;
+  font-style: italic;
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  color: var(--text-main);
+}
+
+.author {
+  font-size: 0.8rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--text-muted);
+}
+
+@media (max-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .imageContainer {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
