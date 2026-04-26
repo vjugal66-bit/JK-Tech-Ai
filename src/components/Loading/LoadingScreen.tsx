@@ -13,7 +13,7 @@ const LoadingScreen = () => {
           transition={{ duration: 0.5, ease: "easeOut" }}
           className={styles.logoWrapper}
         >
-          <img src="/Assets/Logos/JK LOGO ico.png" alt="JK" className={styles.logo} />
+          <img src="/Assets/Logos/JK_Short_logo_.jpeg" alt="JK" className={styles.logo} />
         </motion.div>
 
         {/* Pulsing Ring Animation */}

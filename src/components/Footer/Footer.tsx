@@ -13,7 +13,7 @@ const Footer = () => {
       <div className="container">
         <div className={styles.top}>
           <div className={styles.brand}>
-            <img src="/Assets/Logos/JK full logo.png" alt="JK Tech AI" className={styles.logo} />
+            <img src="/Assets/Logos/JK_full_logo.png" alt="JK Tech AI" className={styles.logo} />
             <p className={styles.desc}>
               Elevating digital standards through high-fidelity engineering 
               and architectural precision.

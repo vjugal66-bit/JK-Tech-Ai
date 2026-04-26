@@ -25,7 +25,7 @@ const AboutPage = () => {
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
             className={styles.imageContainer}
           >
-            <img src="/Assets/Images/Jugal Verma.png" alt="Jugal Verma" className={styles.image} />
+            <img src="/Assets/Images/Jugal_Verma.png" alt="Jugal Verma" className={styles.image} />
           </motion.div>
 
           <motion.div 
